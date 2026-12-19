@@ -1,6 +1,6 @@
 [
   {
-    "id": "8b2f6c1e-4a3d-4f7b-9c21-5e7d8a9b0c11",
+    "id": "b96c7335-3c4d-4b16-856f-94f8a7c1440f",
     "title": "Astana IT Career Fair",
     "city": "Astana",
     "date": "2027-02-12",
@@ -9,7 +9,7 @@
     "updatedAt": "2026-12-10T09:00:00.000Z"
   },
   {
-    "id": "1d4e7a90-2c5b-4e8f-a613-7b9c0d2e3f42",
+    "id": "bef77a4b-0fb3-4837-82b7-fbcfdfa303e4",
     "title": "Node.js Meetup",
     "city": "Almaty",
     "date": "2027-01-28",
@@ -18,7 +18,7 @@
     "updatedAt": "2026-12-11T14:30:00.000Z"
   },
   {
-    "id": "f3a91b27-6d8c-4b0e-8e54-2a1c3d4e5f63",
+    "id": "51a91494-a8c0-4408-bf9d-d1412d5aecfc",
     "title": "Winter Hackathon",
     "city": "Astana",
     "date": "2027-02-20",
@@ -27,7 +27,7 @@
     "updatedAt": "2026-12-12T10:15:00.000Z"
   },
   {
-    "id": "6c0d8e14-9f2a-4d3b-b7e8-4f5a6b7c8d94",
+    "id": "47965106-5b5d-4399-a8f5-516119023086",
     "title": "Startup Pitch Night",
     "city": "Shymkent",
     "date": "2027-03-05",
@@ -36,7 +36,7 @@
     "updatedAt": "2026-12-14T16:45:00.000Z"
   },
   {
-    "id": "a7e25c3f-0b1d-4a6e-9f87-3d2c1b0a9e85",
+    "id": "5fce0372-f430-41bb-a411-6f7250cd609f",
     "title": "Open Air Jazz Concert",
     "city": "Almaty",
     "date": "2027-06-18",
