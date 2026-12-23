@@ -33,4 +33,4 @@ Postman collection: `postman/assignment1.postman_collection.json`
 
 ## AI usage
 
-I used Claude to help with the project structure, code and README.
+I used Claude to help with the project structure.
